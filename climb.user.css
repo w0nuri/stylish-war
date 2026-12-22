@@ -1,13 +1,13 @@
 /* ==UserStyle==
 @name         Лазалки
-@version      0.0.1
+@version      0.0.2
 @namespace    github.com/w0nuri/stylish-war
 @description  Замена подсказок на версию с цифрами
 @updateURL    https://github.com/w0nuri/stylish-war/raw/refs/heads/main/climb.user.css
 @author       Нежность Пушицы (1678069)
 ==/UserStyle== */
 
-@-moz-document url-prefix("https://catwar.net/cw3/"), url-prefix("https://catwar.su/cw3/") 
+@-moz-document url-prefix("https://catwar.net/"), url-prefix("https://catwar.su/") 
 {
     div[style*="/cw3/tree_images/safe0.png"] 
     {
