@@ -1,52 +1,51 @@
 /* ==UserStyle==
 @name         Лазалки
-@version      0.0.2
+@version      0.0.3
 @namespace    github.com/w0nuri/stylish-war
 @description  Замена подсказок на версию с цифрами
 @updateURL    https://github.com/w0nuri/stylish-war/raw/refs/heads/main/climb.user.css
 @author       Нежность Пушицы (1678069)
 ==/UserStyle== */
 
-@-moz-document url-prefix("https://catwar.net/"), url-prefix("https://catwar.su/") 
+@-moz-document url-prefix("https://catwar.net/cw3/"), url-prefix("https://catwar.su/cw3/")
 {
-    div[style*="/cw3/tree_images/safe0.png"] 
-    {
+    .tree-hint--safe[style*="tree_images/safe0.png"] {
+        --tree-hint-url: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe0.png?raw=true") !important;
         background-image: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe0.png?raw=true") !important;
     }
-    div[style*="/cw3/tree_images/safe1.png"] 
-    {
+    .tree-hint--safe[style*="tree_images/safe1.png"] {
+        --tree-hint-url: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe1.png?raw=true") !important;
         background-image: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe1.png?raw=true") !important;
     }
-    div[style*="/cw3/tree_images/safe2.png"] 
-    {
+    .tree-hint--safe[style*="tree_images/safe2.png"] {
+        --tree-hint-url: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe2.png?raw=true") !important;
         background-image: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe2.png?raw=true") !important;
     }
-    div[style*="/cw3/tree_images/safe3.png"] 
-    {
+    .tree-hint--safe[style*="tree_images/safe3.png"] {
+        --tree-hint-url: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe3.png?raw=true") !important;
         background-image: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe3.png?raw=true") !important;
     }
-    div[style*="/cw3/tree_images/safe4.png"] 
-    {
+    .tree-hint--safe[style*="tree_images/safe4.png"] {
+        --tree-hint-url: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe4.png?raw=true") !important;
         background-image: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe4.png?raw=true") !important;
     }
-    div[style*="/cw3/tree_images/safe5.png"] 
-    {
+    .tree-hint--safe[style*="tree_images/safe5.png"] {
+        --tree-hint-url: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe5.png?raw=true") !important;
         background-image: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe5.png?raw=true") !important;
     }
-    div[style*="/cw3/tree_images/safe6.png"] 
-    {
+    .tree-hint--safe[style*="tree_images/safe6.png"] {
+        --tree-hint-url: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe6.png?raw=true") !important;
         background-image: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe6.png?raw=true") !important;
     }
-    div[style*="/cw3/tree_images/safe7.png"] 
-    {
+    .tree-hint--safe[style*="tree_images/safe7.png"] {
+        --tree-hint-url: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe7.png?raw=true") !important;
         background-image: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe7.png?raw=true") !important;
     }
-    div[style*="/cw3/tree_images/safe8.png"] 
-    {
+    .tree-hint--safe[style*="tree_images/safe8.png"] {
+        --tree-hint-url: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe8.png?raw=true") !important;
         background-image: url("https://github.com/w0nuri/stylish-war/blob/main/climb/safe8.png?raw=true") !important;
     }
-    div[style*="/cw3/tree_images/unsafe0.png"] 
-    {
+    .tree-hint--unsafe[style*="tree_images/unsafe0.png"] {
         background-image: url("https://github.com/w0nuri/stylish-war/blob/main/climb/unsafe0.png?raw=true") !important;
     }
 }
