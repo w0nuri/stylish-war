@@ -1,0 +1,12 @@
+/* ==UserStyle==
+@name         Крабы
+@version      0.0.1
+@namespace    github.com/w0nuri/stylish-war
+@updateURL    https://github.com/w0nuri/stylish-war/raw/refs/heads/main/crab_rave.user.css
+@description  Смена модели крабиков на Crab Rave
+==/UserStyle== */
+
+@-moz-document url-prefix("https://catwar.net/cw3/"), url-prefix("https://catwar.su/cw3/") {
+div[style*="765877.png"] {
+background-image: url('https://media.tenor.com/gunXei8t0OoAAAAM/crab-rave.gif') !important; }
+}
